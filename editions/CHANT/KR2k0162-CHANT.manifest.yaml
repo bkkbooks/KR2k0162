@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR2k0162/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2k0162/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三齊略記
+  identifiers:
+    krp: KR2k0162
+  tags:
+    kr-categories: KR2k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0162.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2k0162_001-CHANT.yaml, hash: 'sha256:6c12aefe69afabf4d95448406ca3f8a373d245dc210fabafb4274a8c8cc333c4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2k0162_001-CHANT.markers.yaml, hash: 'sha256:0b43a27191d3d6fe342811474087a962e77fe976dd147d2e4177aa320f304fcb'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR2k0162_CHANT_001-1a.1-h, span: [body, 0, 129]}
+  label: 三齊略記
+  type: section
+  level: 1
+hash: sha256:9589d5a6e900eb3a66f44f13c7c9d07dba34cbf61ef6d78bc09ba1d563d0cdea

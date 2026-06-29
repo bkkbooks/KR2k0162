@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0162/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三齊略記堯山在廣固城西七十里堯巡狩所登遂以為名山頂立祠祠邊有柏樹枯而復生不知幾代樹也臺城東南有蒲臺臺高八丈秦始王所頓處在臺下索馬至今蒲生猶縈似水楊而堪為箭始皇作石塘欲過海看日出處時有神人能驅石下海石去不速神輒鞭之皆流血至今悉赤陽城山石盡起立嶷嶷東傾狀如相隨行
+  hash: sha256:7c4241103e7e9318fe82be351929b420c860b5ea80c6943bad9860665b4caba0
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2k0162_CHANT_001-1a.1-h}
+metadata:
+  title: 三齊略記
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0162.xml
+hash: sha256:6c12aefe69afabf4d95448406ca3f8a373d245dc210fabafb4274a8c8cc333c4
